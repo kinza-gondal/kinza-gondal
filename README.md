@@ -1,4 +1,4 @@
-# Hi there, I'm Kinza Gondal 👋
+# Hi there, I'm Kinza Mukhtar 👋
 
 ## 💻 Android & Kotlin Developer
 
