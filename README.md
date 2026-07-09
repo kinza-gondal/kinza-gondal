@@ -69,7 +69,7 @@ Modern Android Recipe Application built using Kotlin.
 - REST API Integration
 
 🔗 Repository:
-https://github.com/kinza-gondal/CookMate
+https://github.com/kinza-mukhtar/CookMate
 
 ---
 
@@ -90,7 +90,7 @@ Mission-Based Smart Alarm Clock built with Kotlin.
 - Dark Mode
 
 🔗 Repository:
-https://github.com/kinza-gondal/WakeQuest
+https://github.com/kinza-mukhtar/WakeQuest
 
 ---
 
@@ -117,7 +117,7 @@ https://github.com/kinza-gondal/WakeQuest
 ## 📫 Connect With Me
 
 GitHub:
-https://github.com/kinza-gondal
+https://github.com/kinza-mukhtar
 
 LinkedIn:
 (Coming Soon)
